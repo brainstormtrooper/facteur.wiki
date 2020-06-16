@@ -10,5 +10,5 @@ At this point the app should meet the following criteria:
 
 * Minimally functional (Done)
 * Basically user friendly (In progress)
-* Clean code (To do)
+* Clean code (in progress)
 * Some basic tests and/or linting (To do)
