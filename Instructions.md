@@ -10,6 +10,8 @@ You might want to create your email template in an external editor such as Blue 
 
 In order to parse the values into the template for each recipient, you will need to reference your variables with {{variable}} (double accolades).
 
+I'm making a page on that here.
+
 More on that to come.
 
 ### Recipients
