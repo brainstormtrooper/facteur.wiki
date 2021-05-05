@@ -70,3 +70,11 @@ On the results screen, press the send button and the results will appear in the 
 
 
 **That's it, you have successfully sent an emailing**
+
+## Saving your work
+
+The file menu (on the right of the title bar) allows you to save your work to reuse smtp settings, templates, and/or recipient info. 
+
+You can start work on an emailing and come back to it or make changes for subsequent communications.
+
+The file open dialog (button to the left of the title bar) allows you to open previously saved mailings.
