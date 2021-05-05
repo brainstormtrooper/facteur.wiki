@@ -6,7 +6,7 @@ Before you get going with the emailer, there are a couple of things to prepare i
 
 ### Template
 
-You might want to create your email template in an external editor such as Blue Griffon and then import it into the emailer.
+You might want to create your email template in an external editor such as Blue Griffon or Bluefish and then import it into the emailer.
 
 In order to parse the values into the template for each recipient, you will need to reference your variables with {{variable}} (double accolades).
 
