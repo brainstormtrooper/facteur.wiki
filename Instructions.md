@@ -16,9 +16,18 @@ More on that to come.
 
 You will need to prepare a CSV file with the recipient information.
 
-This file needs to have a headings row (first row) with "address" a the first column. Each subsequent column name will be a variable in the email template you create.
+This file needs to have a headings row (first row) with "address" as the first column. Each subsequent column name will be a variable in the email template you create.
 
 each row will start with the email address of the recipient followed by the values to assign to each variable.
+
+Example:
+
+```
+address,name,likes
+recipient1@email.com,Bob,red cars
+recipient2@otheremail.com,Tom,fast cars
+recipient3@email.com,Sam,luxury cars
+```
 
 ## Settings
 
