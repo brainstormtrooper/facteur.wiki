@@ -22,5 +22,10 @@ https://uicookies.com/free-email-templates/
 
 https://chamaileon.io/resources/900-free-responsive-email-templates-to-help-you-start-with-email-design/
 
+## Excellent resources
+
+https://emailframe.work/
+
+https://github.com/InterNations/antwort/wiki
 
 ## Editing templates
