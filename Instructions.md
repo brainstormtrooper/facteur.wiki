@@ -49,13 +49,15 @@ Now you should see all the recipient data (addresses, variables as the column he
 
 ## Template
 
-![Screenshot from 2021-05-02 08-35-38](https://user-images.githubusercontent.com/393030/117099780-62c6ba00-ad72-11eb-87be-af47f46fdf38.png)
+![Screenshot from 2023-06-27 07-10-19](https://github.com/brainstormtrooper/facteur/assets/393030/76ff6b8b-d07f-4bed-b71e-d1571aee92c4)
 
 On the template screen you can create the templates for the HTML and plain-text versions of your emailing.
 
-The editor is pretty simple, so if you want a more complicated design you may want to use an external editor and import the the template.
+A panel on the right allows you to add attachments and inline (cid) images.
 
-![Screenshot from 2021-05-02 08-35-07](https://user-images.githubusercontent.com/393030/117100064-0fa13700-ad73-11eb-829a-df2cc8b272fe.png)
+You can also preview your HTML template.
+
+The editor is pretty simple, so if you want a more complicated design you may want to use an external editor and import the the template.
 
 As mentioned above the variables to replace in the template need to be enclosed in double accolades.
 
