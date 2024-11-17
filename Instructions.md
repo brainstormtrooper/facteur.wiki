@@ -31,9 +31,22 @@ recipient2@otheremail.com,Tom,fast cars
 recipient3@email.com,Sam,luxury cars
 ```
 
+### Connection
+
+In order to send your mailing, you must first configure an SMTP connection.
+
+This can be done right from the Settings screen by pressing the add connection button.
+
+The connection configuration form is pretty straight forward.
+
+Connections can also be imported and exported.
+
+![Connection Settings](https://github.com/user-attachments/assets/9c0445b2-9152-462e-88f8-dd91c4f7a08c)
+
+
 ## Settings
 
-![Screenshot from 2021-05-02 07-48-31](https://user-images.githubusercontent.com/393030/117098822-d1eedf00-ad6f-11eb-9de7-d182afcfcf2e.png)
+![Main settings](https://github.com/user-attachments/assets/556877e7-4a41-4afe-b98a-43ad95b9c49f)
 
 On the settings screen, fill out the information for the smtp account to be used and the email subject.
 
@@ -41,7 +54,7 @@ Don't forget to hit "save" when you're done.
 
 ## Recipients
 
-![Screenshot from 2021-05-02 08-32-09](https://user-images.githubusercontent.com/393030/117099631-f2b83400-ad71-11eb-8f25-7c14501da5e0.png)
+![Recipients](https://github.com/user-attachments/assets/e796b9e0-9b76-4c7a-917c-41601632c4ad)
 
 On the recipients screen you will need to import the CSV file you created earlier.
 
@@ -49,11 +62,14 @@ Now you should see all the recipient data (addresses, variables as the column he
 
 ## Template
 
-![Screenshot from 2023-06-27 07-10-19](https://github.com/brainstormtrooper/facteur/assets/393030/76ff6b8b-d07f-4bed-b71e-d1571aee92c4)
+![Screenshot From 2024-11-17 12-31-01](https://github.com/user-attachments/assets/bfcc1c43-582b-4f05-ad89-dfde999cd3cb)
+
 
 On the template screen you can create the templates for the HTML and plain-text versions of your emailing.
 
 A panel on the right allows you to add attachments and inline (cid) images.
+
+![Code view and side panel](https://github.com/user-attachments/assets/fe1f3830-d55e-47ee-bce9-bcf519bd88b1)
 
 You can also preview your HTML template.
 
@@ -65,7 +81,7 @@ If you create a template in the app, or modify your imported template,you will n
 
 ## Results
 
-![Screenshot from 2021-05-03 07-14-41](https://user-images.githubusercontent.com/393030/117100425-04024000-ad74-11eb-8586-88b290170985.png)
+![Results](https://github.com/user-attachments/assets/1ddeaba3-63b4-4dcb-a5a1-053321dd9030)
 
 Once you have all your recipients and variables and you have your template ready you can send the emailing.
 
